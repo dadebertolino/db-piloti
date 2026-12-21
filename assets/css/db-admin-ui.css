@@ -1,0 +1,29 @@
+/* DB Admin UI — design system condiviso (versione compatta) */
+.db-admin{--db-primary:#2271b1;--db-primary-dark:#135e96;--db-text:#1d2327;--db-muted:#646970;--db-border:#dcdcde;--db-bg:#fff;--db-radius:8px;--db-success:#00a32a;--db-error:#d63638;max-width:960px;color:var(--db-text)}
+.db-admin__title{display:flex;align-items:center;gap:8px;font-size:23px;font-weight:600;margin-bottom:16px}
+.db-admin__title .dashicons{font-size:28px;width:28px;height:28px;color:var(--db-primary)}
+.db-card{background:var(--db-bg);border:1px solid var(--db-border);border-radius:var(--db-radius);padding:20px 24px;margin:0 0 20px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.db-card__title{font-size:16px;font-weight:600;margin:0 0 14px}
+.db-card__title:not(:first-child){margin-top:24px}
+.db-help{color:var(--db-muted);margin:-6px 0 14px}
+.db-tabs{display:flex;gap:4px;border-bottom:1px solid var(--db-border);margin:0 0 20px;flex-wrap:wrap}
+.db-tab{padding:10px 16px;text-decoration:none;color:var(--db-muted);border-bottom:3px solid transparent;margin-bottom:-1px;font-weight:500}
+.db-tab:hover{color:var(--db-text)}
+.db-tab.is-active{color:var(--db-primary);border-bottom-color:var(--db-primary)}
+.db-field{margin:0 0 16px}
+.db-field label{display:block;font-weight:600;margin-bottom:6px}
+.db-field input[type=text],.db-field input[type=url],.db-field input[type=date],.db-field input[type=time],.db-field input[type=number],.db-field textarea{width:100%;max-width:100%;padding:8px 10px;border:1px solid #8c8f94;border-radius:4px;font-size:15px;box-sizing:border-box}
+.db-field--inline{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.db-field--inline label{margin:0}
+.db-field--inline input{width:auto!important}
+.db-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 20px}
+.db-btn{display:inline-block;padding:10px 18px;border-radius:4px;border:1px solid var(--db-primary);background:#fff;color:var(--db-primary);font-weight:600;cursor:pointer;font-size:14px;text-decoration:none}
+.db-btn--primary{background:var(--db-primary);color:#fff}
+.db-btn--primary:hover{background:var(--db-primary-dark);border-color:var(--db-primary-dark);color:#fff}
+.db-notice{padding:12px 16px;border-radius:var(--db-radius);margin:0 0 16px;border-left:4px solid}
+.db-notice--success{background:#edfaef;border-color:var(--db-success)}
+.db-notice--error{background:#fcf0f1;border-color:var(--db-error)}
+.db-table-wrap{overflow-x:auto}
+.db-table{width:100%;border-collapse:collapse}
+.db-table th,.db-table td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--db-border);vertical-align:top}
+.db-table th{font-weight:600;color:var(--db-muted);font-size:13px}

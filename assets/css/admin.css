@@ -1,0 +1,23 @@
+/* DB Piloti: stili specifici (il resto viene da db-admin-ui.css). */
+.dbpl-admin.db-admin { max-width: none; }
+.dbpl-row { display: flex; gap: 20px; align-items: flex-start; }
+.dbpl-row .dbpl-grow { flex: 1; }
+.dbpl-admin .dbpl-num { width: 110px !important; font-size: 22px !important; font-weight: 700; text-align: center; }
+.dbpl-admin .dbpl-iso { width: 90px !important; text-transform: uppercase; }
+.dbpl-photo__preview { display: grid; place-items: center; width: 220px; aspect-ratio: 4 / 3; margin: 0 0 8px; background: #f0f0f1; border: 1px dashed var(--db-border); border-radius: var(--db-radius); overflow: hidden; color: var(--db-muted); }
+.dbpl-photo__preview img { width: 100%; height: 100%; object-fit: cover; }
+.dbpl-photo__remove { margin-left: 10px; color: var(--db-error); }
+.dbpl-forma { border: 0; padding: 0; }
+.dbpl-forma label { display: inline-block; margin-right: 18px; font-weight: 400; }
+.dbpl-consent__check { display: flex; gap: 8px; align-items: flex-start; font-weight: 600; }
+.dbpl-consent__check input { margin-top: 3px; }
+.dbpl-consent input[type=date], .dbpl-consent input[type=text] { width: 100%; }
+.dbpl-badge { display: inline-block; min-width: 28px; padding: 2px 6px; background: var(--db-primary, #2271b1); color: #fff; border-radius: 4px; text-align: center; }
+.dbpl-thumb { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; margin-right: 4px; }
+.dbpl-tag { padding: 1px 6px; background: #00b0a2; color: #fff; border-radius: 3px; font-size: 11px; text-transform: uppercase; }
+.dbpl-ok { color: #00691c; font-weight: 600; }
+.dbpl-no { color: #8a5a00; }
+.dbpl-listhelp { margin: 8px 0; }
+.column-dbpl_num { width: 50px; }
+.column-dbpl_foto { width: 115px; }
+@media (max-width: 782px) { .dbpl-row { flex-direction: column; gap: 0; } }
