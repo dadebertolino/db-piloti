@@ -22,14 +22,14 @@ class DBPL_Shortcode {
         $it = array(
             'search' => 'Cerca pilota, pallone, matricola o nazione', 'all' => 'Tutti', 'special' => 'Special shape',
             'filters' => 'Filtra i piloti', 'none' => 'Nessun pilota corrisponde alla ricerca.', 'empty' => 'L\'elenco dei piloti sarà pubblicato a breve.',
-            'pilot' => 'Pilota', 'balloon' => 'Pallone', 'reg' => 'Matricola', 'maker' => 'Costruttore', 'model' => 'Modello',
+            'country' => 'Nazione', 'reg' => 'Matricola', 'maker' => 'Costruttore', 'model' => 'Modello',
             'volume' => 'Volume', 'year' => 'Anno', 'shape' => 'Forma', 'classic' => 'Classica', 'close' => 'Chiudi',
             'count' => '%d piloti', 'number' => 'Numero',
         );
         $en = array(
             'search' => 'Search pilot, balloon, registration or country', 'all' => 'All', 'special' => 'Special shape',
             'filters' => 'Filter pilots', 'none' => 'No pilot matches your search.', 'empty' => 'The list of pilots will be published soon.',
-            'pilot' => 'Pilot', 'balloon' => 'Balloon', 'reg' => 'Registration', 'maker' => 'Manufacturer', 'model' => 'Model',
+            'country' => 'Country', 'reg' => 'Registration', 'maker' => 'Manufacturer', 'model' => 'Model',
             'volume' => 'Volume', 'year' => 'Year', 'shape' => 'Shape', 'classic' => 'Classic', 'close' => 'Close',
             'count' => '%d pilots', 'number' => 'Number',
         );
@@ -98,8 +98,8 @@ class DBPL_Shortcode {
                         <button type="button" class="dbpl-card" data-dbpl-open="<?php echo (int) $i; ?>" aria-haspopup="dialog">
                             <span class="dbpl-card__img"><?php if ($img) : ?><img src="<?php echo esc_url($base . $img); ?>" alt="" loading="lazy" decoding="async"><?php else : ?><span aria-hidden="true">🎈</span><?php endif; ?></span>
                             <span class="dbpl-card__num"><span class="screen-reader-text"><?php echo esc_html($t['number']); ?> </span><?php echo (int) $p['numero']; ?></span>
-                            <strong class="dbpl-card__title"><?php echo esc_html($b['nome'] ?: $name); ?></strong>
-                            <span class="dbpl-card__pilot"><?php echo esc_html(trim(self::flag($p['nazione'] ?? '') . ' ' . $name)); ?></span>
+                            <strong class="dbpl-card__pilot"><?php echo esc_html(trim(self::flag($p['nazione'] ?? '') . ' ' . $name)); ?></strong>
+                            <?php if (!empty($b['nome'])) : ?><span class="dbpl-card__balloon"><?php echo esc_html($b['nome']); ?></span><?php endif; ?>
                             <?php if (($b['forma'] ?? '') === 'special') : ?><span class="dbpl-tag"><?php echo esc_html($t['special']); ?></span><?php endif; ?>
                         </button>
                     </li>

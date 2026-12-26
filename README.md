@@ -37,7 +37,7 @@ Solo se è **pubblicata** e ha **numero**, **nome e cognome** e la **spunta del 
 [db_piloti filtri="no"]
 ```
 
-Mostra una griglia di schede con il numero in evidenza. Ci sono la ricerca (pilota, pallone, matricola, nazione) e i filtri (special shape e nazioni, quando ce ne sono). Toccando una scheda si apre il dettaglio con le due foto e i dati tecnici. È accessibile da tastiera e funziona anche senza JavaScript (solo la griglia).
+Mostra una griglia di schede con il numero e, in grande, nome e cognome del pilota; sotto compare il nome del pallone, se c'è. Ci sono la ricerca (pilota, pallone, matricola, nazione) e i filtri (special shape e nazioni, quando ce ne sono). Toccando una scheda si apre il dettaglio con le due foto e i dati tecnici. È accessibile da tastiera e funziona anche senza JavaScript (solo la griglia).
 
 I colori si cambiano dal tema con le variabili CSS `--dbpl-accent` e `--dbpl-ink` su `.dbpl-wall`.
 

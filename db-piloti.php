@@ -3,7 +3,7 @@
  * Plugin Name:       DB Piloti
  * Plugin URI:        https://github.com/dadebertolino/db-piloti
  * Description:       Schede di piloti e mongolfiere per raduni aerostatici: numero di iscrizione, foto del pilota e del pallone, nazionalità, matricola e dati tecnici. Pubblica solo le schede con il consenso del pilota, in un file JSON statico per app e PWA e con lo shortcode [db_piloti].
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Davide Bertolino
@@ -22,7 +22,7 @@
 
 if (!defined('ABSPATH')) exit;
 
-define('DBPL_VERSION', '1.0.0');
+define('DBPL_VERSION', '1.1.0');
 define('DBPL_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('DBPL_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('DBPL_PLUGIN_FILE', __FILE__);
