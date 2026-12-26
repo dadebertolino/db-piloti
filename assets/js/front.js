@@ -61,11 +61,11 @@
       var info = p.info ? (p.info[lang] || p.info.it) : '';
       body.innerHTML =
         '<p class="dbpl-dialog__num">' + esc(p.numero) + '</p>' +
-        '<h2 id="' + esc(data.id) + '-title">' + esc(b.nome || name) + '</h2>' +
+        '<h2 id="' + esc(data.id) + '-title">' + esc(name) + '</h2>' +
+        (b.nome ? '<p class="dbpl-dialog__balloon">' + esc(b.nome) + '</p>' : '') +
         '<div class="dbpl-dialog__photos">' + img(p.foto_pallone, b.nome || '') + img(p.foto_pilota, name) + '</div>' +
         '<dl>' +
-          row(t.pilot, (flag(p.nazione) + ' ' + name + (p.nazione ? ' (' + p.nazione + ')' : '')).trim()) +
-          row(t.balloon, b.nome) +
+          row(t.country, p.nazione ? (flag(p.nazione) + ' ' + p.nazione).trim() : '') +
           row(t.reg, b.matricola) +
           row(t.maker, b.costruttore) +
           row(t.model, b.modello) +
