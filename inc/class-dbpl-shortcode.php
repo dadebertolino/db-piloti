@@ -96,7 +96,7 @@ class DBPL_Shortcode {
                     ?>
                     <li data-dbpl-item data-n="<?php echo esc_attr($p['nazione'] ?? ''); ?>" data-s="<?php echo ($b['forma'] ?? '') === 'special' ? '1' : '0'; ?>" data-q="<?php echo esc_attr($hay); ?>">
                         <button type="button" class="dbpl-card" data-dbpl-open="<?php echo (int) $i; ?>" aria-haspopup="dialog">
-                            <span class="dbpl-card__img"><?php if ($img) : ?><img src="<?php echo esc_url($base . $img); ?>" alt="" loading="lazy" decoding="async"><?php else : ?><span aria-hidden="true">🎈</span><?php endif; ?></span>
+                            <span class="dbpl-card__img"><?php if ($img) : ?><img class="dbpl-card__fill" src="<?php echo esc_url($base . $img); ?>" alt="" loading="lazy" decoding="async"><img class="dbpl-card__photo" src="<?php echo esc_url($base . $img); ?>" alt="" loading="lazy" decoding="async"><?php else : ?><span aria-hidden="true">🎈</span><?php endif; ?></span>
                             <span class="dbpl-card__num"><span class="screen-reader-text"><?php echo esc_html($t['number']); ?> </span><?php echo (int) $p['numero']; ?></span>
                             <strong class="dbpl-card__pilot"><?php echo esc_html(trim(self::flag($p['nazione'] ?? '') . ' ' . $name)); ?></strong>
                             <?php if (!empty($b['nome'])) : ?><span class="dbpl-card__balloon"><?php echo esc_html($b['nome']); ?></span><?php endif; ?>
