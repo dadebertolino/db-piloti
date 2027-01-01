@@ -10,8 +10,11 @@
 .dbpl-grid li[hidden] { display: none; }
 .dbpl-card { position: relative; display: flex; flex-direction: column; gap: .25em; width: 100%; height: 100%; padding: 0 0 .9em; border: 1px solid var(--dbpl-line); border-radius: 6px; background: #fff; color: var(--dbpl-ink); text-align: left; font: inherit; cursor: pointer; overflow: hidden; }
 .dbpl-card:hover { box-shadow: 0 4px 14px #0002; }
-.dbpl-card__img { display: grid; place-items: center; aspect-ratio: 4 / 3; background: #eef6f6; font-size: 3em; overflow: hidden; }
-.dbpl-card__img img { width: 100%; height: 100%; object-fit: cover; }
+.dbpl-card__img { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 5; background: #eef6f6; font-size: 3em; overflow: hidden; }
+/* Foto sempre intera; i bordi vuoti li riempie la stessa foto sfocata. */
+.dbpl-wall .dbpl-card__img img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; margin: 0; }
+.dbpl-wall .dbpl-card__img img.dbpl-card__photo { object-fit: contain; }
+.dbpl-wall .dbpl-card__img img.dbpl-card__fill { object-fit: cover; filter: blur(14px); transform: scale(1.15); }
 .dbpl-card__num { position: absolute; top: .5em; left: .5em; min-width: 2.2em; padding: .15em .45em; background: var(--dbpl-accent); color: #fff; font-weight: 700; font-size: 1.1em; text-align: center; border-radius: 4px; }
 .dbpl-card__pilot { padding: .35em .6em 0; font-size: 1.35em; line-height: 1.2; overflow-wrap: anywhere; }
 .dbpl-card__balloon { padding: 0 .87em; color: var(--dbpl-muted); font-size: .92em; overflow-wrap: anywhere; }
